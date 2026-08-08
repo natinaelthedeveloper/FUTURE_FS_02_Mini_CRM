@@ -1,9 +1,5 @@
 # FUTURE_FS_02: Mini CRM Web Application
 
-> **Track Code:** FS (Full Stack Web Development)  
-> **Task Number:** Task 2 — Mini CRM Application  
-> **Internship Program:** Future Interns
-
 A lightweight, full-stack Client Relationship Management (CRM) web application built with the MERN stack. Designed to track incoming leads, manage client status pipelines, and record timestamped notes with full light/dark mode support.
 
 ---
